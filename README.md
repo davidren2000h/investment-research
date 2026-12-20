@@ -26,6 +26,7 @@
 - [421 美元的微软，可以买了吗？](companies/microsoft/2026-01-valuation/article.md)
 - [微软CEO萨提亚又卖股票了](companies/microsoft/2026-satya-stock-sales/article.md)
 - [假如盖茨对微软是真爱](companies/microsoft/2026-gates-hypothetical/article.md)
+- [一个不得安宁的圣诞假期：谈Satya Nadella眼中的AI时代网络安全危机](companies/microsoft/2026-satya-ai-cybersecurity/article.md)
 
 ### SpaceX 研究
 
